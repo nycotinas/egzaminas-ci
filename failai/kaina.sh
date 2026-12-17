@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Skaičiuoja parkavimo kainą eurais pagal stovėjimo minutes.
 if [[ $# -ne 1 ]]; then
-    echo "Naudojimas: $0 MINUTES" >&2
+    echo "Naudojimas:  MINUTES" >&2
     exit 2
 fi
 
